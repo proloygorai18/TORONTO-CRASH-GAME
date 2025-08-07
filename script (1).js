@@ -1,0 +1,1 @@
+if (!localStorage.getItem(KEY_BAL)) setBal(100);
